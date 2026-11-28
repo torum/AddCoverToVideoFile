@@ -10,7 +10,7 @@
 		Height="470" MinHeight="470"
 		DragDrop.AllowDrop="True"
         Icon="/Assets/avalonia-logo.ico"
-        Title="AddCoverToVideoFile v1.0.0.8">
+        Title="AddCoverToVideoFile v1.0.1">
 
     <Design.DataContext>
         <!-- This only sets the DataContext for the previewer in an IDE,
